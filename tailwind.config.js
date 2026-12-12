@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{ts,tsx}'],theme:{extend:{colors:Object.fromEntries(['obsidian','graphite','ivory','silver','rose','mocha','peach'].map(c=>[c,`rgb(var(--c-${c}) / <alpha-value>)`]))}}}
